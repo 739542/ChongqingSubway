@@ -1,0 +1,10 @@
+release/dragablegraphicsview.o
+release/drawgraph.o
+release/graphview.o
+release/main.o
+release/mainwindow.o
+release/routeplan.o
+release/station.o
+release/moc_dragablegraphicsview.o
+release/moc_drawgraph.o
+release/moc_mainwindow.o

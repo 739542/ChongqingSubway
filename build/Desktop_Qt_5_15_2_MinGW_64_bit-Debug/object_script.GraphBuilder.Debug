@@ -1,0 +1,10 @@
+debug/dragablegraphicsview.o
+debug/drawgraph.o
+debug/graphview.o
+debug/main.o
+debug/mainwindow.o
+debug/routeplan.o
+debug/station.o
+debug/moc_dragablegraphicsview.o
+debug/moc_drawgraph.o
+debug/moc_mainwindow.o
